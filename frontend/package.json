@@ -1,5 +1,6 @@
 {
   "name": "movie-review-frontend",
+   "homepage": "https://majanemohapi.github.io/movie-review-platform",
   "version": "1.0.0",
   "private": true,
   "dependencies": {
@@ -13,8 +14,10 @@
   },
   "scripts": {
     "start": "react-scripts start",
+    "predeploy": "npm run build",
     "build": "react-scripts build",
-    "test": "react-scripts test"
+    "test": "react-scripts test",
+    "deploy": "gh-pages -d build"
   },
   "browserslist": {
     "production": [
